@@ -312,5 +312,3 @@ Melihat daftar semua akun yang terdaftar di sistem (Admin use case).
     Server berjalan di `http://localhost:8080`.
 
 -----
-
-*Dokumentasi ini dibuat otomatis untuk memenuhi tugas UAS Praktikum PPW 2025.*
